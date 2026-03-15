@@ -1,0 +1,58 @@
+body{
+margin:0;
+font-family:Arial;
+background: radial-gradient(circle,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+animation:bgmove 8s infinite alternate;
+}
+@keyframes bgmove{
+0%{background-position:left}
+100%{background-position:right}
+}
+.container{margin-top:50px;}
+.panel{
+background:rgba(0,0,0,0.6);
+width:420px;
+margin:auto;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 20px #00eaff;
+}
+.hidden{display:none;}
+input{
+display:block;
+margin:10px auto;
+padding:10px;
+width:80%;
+border-radius:8px;
+border:none;
+}
+button{
+padding:12px;
+margin:8px;
+width:80%;
+border:none;
+border-radius:10px;
+background:#0099ff;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+button:hover{background:#006eff;}
+
+.heroArea{display:flex;justify-content:center;align-items:center;gap:10px;margin-bottom:10px;}
+.avatar{width:80px;height:80px;border-radius:50%;border:3px solid gold;}
+.enemy{position:absolute;top:10px;right:50px;}
+.selectable{cursor:pointer;border:3px solid #00eaff;transition:transform 0.3s;}
+.selectable:hover{transform:scale(1.1);}
+.xpBox{width:200px;height:15px;background:#333;border-radius:10px;overflow:hidden;}
+#xpBar{height:100%;width:0%;background:linear-gradient(to right,#00f260,#0575e6);transition:width .5s;}
+.topUI{display:flex;justify-content:space-between;align-items:center;}
+.timerBox{width:90%;height:10px;background:#333;border-radius:10px;margin:10px auto;}
+#timerBar{height:100%;width:100%;background:linear-gradient(to right,#00eaff,#0072ff);transition:width 1s linear;}
+.skillEffect{position:absolute;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#00ffff,#00ff00);animation:skillAnim 0.5s ease-out;top:100px;left:50px;}
+@keyframes skillAnim{0%{transform:scale(0);opacity:1;}50%{transform:scale(1.2);opacity:0.8;}100%{transform:scale(1.5);opacity:0;}}
+.victory{color:#00ff99;}
+.defeat{color:#ff4444;}
+.heroChoices{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}

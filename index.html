@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ML Quiz Battle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LOGIN PAGE -->
+    <div id="loginPage" class="panel">
+        <h1>Code Legends Quiz</h1>
+        <input id="username" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <button onclick="signup()">Sign Up</button>
+        <p id="msg"></p>
+    </div>
+
+    <!-- HERO SELECTION PAGE -->
+    <div id="heroSelectPage" class="panel hidden">
+        <h2>Choose Your Hero</h2>
+        <div id="heroChoices"></div>
+    </div>
+
+    <!-- MENU PAGE -->
+    <div id="menuPage" class="panel hidden">
+        <h2>Welcome <span id="player"></span></h2>
+        <button onclick="newGame()">New Game</button>
+        <button onclick="resumeGame()">Resume</button>
+        <button onclick="showLeaderboard()">Leaderboard</button>
+        <button onclick="showHistory()">History</button>
+        <button onclick="exitGame()">Exit</button>
+    </div>
+
+    <!-- QUIZ PAGE -->
+    <div id="quizPage" class="panel hidden">
+        <div class="heroArea">
+            <img id="heroAvatar" class="avatar" alt="Your Hero">
+            <div class="xpBox"><div id="xpBar"></div></div>
+        </div>
+        <img id="enemyAvatar" class="avatar enemy" alt="Enemy Hero">
+        <div class="topUI">
+            <button onclick="goHome()">Home</button>
+            <button onclick="restartGame()">Restart</button>
+            <div id="timer">10</div>
+        </div>
+        <div class="timerBox"><div id="timerBar"></div></div>
+        <h2 id="question"></h2>
+        <div id="answers"></div>
+    </div>
+
+    <!-- RESULT PAGE -->
+    <div id="resultPage" class="panel hidden">
+        <h1 id="resultTitle"></h1>
+        <p id="finalScore"></p>
+        <p id="rankText"></p>
+        <button onclick="newGame()">Play Again</button>
+        <button onclick="goHome()">Main Menu</button>
+    </div>
+
+    <!-- LEADERBOARD -->
+    <div id="leaderboardPage" class="panel hidden">
+        <h2>Leaderboard</h2>
+        <ul id="leaderList"></ul>
+        <button onclick="goHome()">Back</button>
+    </div>
+
+    <!-- HISTORY -->
+    <div id="historyPage" class="panel hidden">
+        <h2>History</h2>
+        <ul id="historyList"></ul>
+        <button onclick="goHome()">Back</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
